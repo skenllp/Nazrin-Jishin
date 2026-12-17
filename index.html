@@ -31,7 +31,7 @@
   <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
 
   <link rel="preload" as="image" href="assets/images/cover.webp" type="image/webp" fetchpriority="high">
-  <link rel="preload" as="font" href="assets/fonts/great-vibes.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="assets/fonts/allura.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="font" href="assets/fonts/cormorant-garamond.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="video" href="assets/video/opening.mp4" type="video/mp4">
   <link rel="preload" as="image" href="assets/images/invitation-background.webp" type="image/webp">
@@ -124,6 +124,13 @@
         <path d="M12 46h40v6H12z" />
         <path d="M22 52v4M42 52v4" />
       </symbol>
+      <symbol id="mono-ring" viewBox="0 0 120 120">
+        <circle cx="60" cy="60" r="57" stroke-width="1.1"/>
+        <circle cx="60" cy="60" r="52.5" stroke-width=".7" opacity=".75"/>
+        <circle class="dots" cx="60" cy="60" r="47"/>
+        <path class="fill" d="M60 .5l3.4 5-3.4 5-3.4-5zM60 109.5l3.4 5-3.4 5-3.4-5zM.5 60l5-3.4 5 3.4-5 3.4zM109.5 60l5-3.4 5 3.4-5 3.4z"/>
+        <path class="thin" d="M19 19l6 6M101 19l-6 6M19 101l6-6M101 101l-6-6"/>
+      </symbol>
       <symbol id="i-hand" viewBox="0 0 48 48"><path d="M19 23V9.5a3 3 0 0 1 6 0V21M25 20.5v-3a3 3 0 0 1 6 0V22M31 21.5a3 3 0 0 1 6 0V30c0 7.5-4.8 12.5-11.5 12.5H24c-4 0-6.6-1.8-8.8-5l-5.4-8a2.9 2.9 0 0 1 4.6-3.5L19 30"/></symbol>
       <symbol id="i-chevron" viewBox="0 0 32 32"><path d="M8 12l8 8 8-8"/></symbol>
       <symbol id="i-replay" viewBox="0 0 32 32"><path d="M7.5 15.5A8.8 8.8 0 1 1 10 22.2"/><path d="M5 11l2.6 4.8L12.4 13"/></symbol>
@@ -139,6 +146,7 @@
     <div class="landing-media">
       <img id="coverImg" class="cover-img section-bg" src="assets/images/cover.webp" alt="Closed emerald-green wedding invitation with a golden medallion" decoding="async" fetchpriority="high">
     </div>
+    <div class="landing-logo"><div class="mono " role="img" aria-label="N J monogram"><svg class="mono-ring" aria-hidden="true"><use href="#mono-ring"></use></svg><span class="mono-letters" aria-hidden="true"><span class="mn">N</span><span class="mj">J</span></span></div></div>
     <div class="temple-glow" aria-hidden="true"></div>
 
     <div class="landing-inner section-content">
@@ -337,7 +345,7 @@
             <p class="bl-names">Nazrin &amp; Jishin</p>
             <p class="bl-comp-k">Best compliments from</p>
             <p class="bl-comp">Mohammed Farhan<br><em>&amp;</em><br>Mehrin Jahan</p>
-            <p class="bl-mono" aria-label="N and J">N <i>&amp;</i> J</p>
+            <div class="mono bl-mono" role="img" aria-label="N J monogram"><svg class="mono-ring" aria-hidden="true"><use href="#mono-ring"></use></svg><svg class="mono-spark" aria-hidden="true" viewBox="0 0 48 48"><use href="assets/decorations/ornaments.svg#crescent"></use></svg><span class="mono-letters" aria-hidden="true"><span class="mn">N</span><span class="mj">J</span></span></div>
             <button class="replay" id="replayBtn" type="button"><svg class="ico"><use href="#i-replay"></use></svg> Replay Invitation</button>
           </div>
         </div>

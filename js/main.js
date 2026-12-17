@@ -47,7 +47,7 @@
     var t0 = performance.now(), DUR = 3000;
     (function step(now) {
       var k = Math.min(1, (now - t0) / DUR);
-      bgAudio.volume = AUDIO_VOL * k;
+      bgAudio.volume = Math.max(0, Math.min(1, AUDIO_VOL * k));
       if (k < 1 && !bgAudio.paused) requestAnimationFrame(step);
     })(t0);
   }
@@ -260,7 +260,8 @@
   function warmFonts() {
     if (!(document.fonts && document.fonts.load)) return Promise.resolve();
     return Promise.all([
-      document.fonts.load('400 48px "Great Vibes"'),
+      document.fonts.load('400 48px "Allura"'),
+      document.fonts.load('700 24px "Aref Ruqaa"', '\u0628'),
       document.fonts.load('500 18px "Cormorant Garamond"'),
       document.fonts.load('400 18px "EB Garamond"'),
       document.fonts.load('500 12px Cinzel'),
