@@ -92,12 +92,13 @@
 
   /* ---------- sizing ---------- */
   function baseCount() {
-    var n = (W * H) / 12500;
-    return Math.max(52, Math.min(132, Math.round(n)));
+    var small = W < 700;
+    var n = (W * H) / (small ? 22000 : 12500);
+    return small ? Math.max(18, Math.min(30, Math.round(n))) : Math.max(52, Math.min(132, Math.round(n)));
   }
 
   function resize() {
-    DPR = Math.min(window.devicePixelRatio || 1, 1.75);
+    DPR = Math.min(window.devicePixelRatio || 1, window.innerWidth < 700 ? 1.25 : 1.75);
     W = window.innerWidth;
     H = window.innerHeight;
     canvas.width = Math.round(W * DPR);

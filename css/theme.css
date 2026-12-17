@@ -130,23 +130,26 @@ body {
 
 /* staggered text reveal, uses the reference's own .reveal / IntersectionObserver
    (after the video has crossfaded into the background) */
-.scene--hero .reveal { filter: blur(6px); transform: translate3d(0, 12px, 0); transition: opacity 1.05s var(--ease), transform 1.05s var(--ease), filter 1.05s var(--ease); }
+.scene--hero .reveal { filter: blur(6px); transform: translate3d(0, 12px, 0); transition: opacity .6s var(--ease), transform .6s var(--ease), filter .6s var(--ease); }
 .scene--hero .reveal.in { filter: none; transform: none; }
-.scene--hero .section-content > :nth-child(2)  { transition-delay: .60s }
-.scene--hero .section-content > :nth-child(3)  { transition-delay: .85s }
-.scene--hero .section-content > :nth-child(4)  { transition-delay: 1.10s }
-.scene--hero .section-content > :nth-child(5)  { transition-delay: 1.35s }
-.scene--hero .section-content > :nth-child(6)  { transition-delay: 1.60s }
-.scene--hero .section-content > :nth-child(7)  { transition-delay: 1.80s }
-.scene--hero .section-content > :nth-child(8)  { transition-delay: 2.05s }
-.scene--hero .section-content > :nth-child(9)  { transition-delay: 2.30s }
-.scene--hero .section-content > :nth-child(10) { transition-delay: 2.55s }
-.scene--hero .section-content > :nth-child(11) { transition-delay: 2.80s }
+.scene--hero .section-content > :nth-child(1) { transition-delay: 0.0s }
+.scene--hero .section-content > :nth-child(2) { transition-delay: 0.1s }
+.scene--hero .section-content > :nth-child(3) { transition-delay: 0.2s }
+.scene--hero .section-content > :nth-child(4) { transition-delay: 0.3s }
+.scene--hero .section-content > :nth-child(5) { transition-delay: 0.4s }
+.scene--hero .section-content > :nth-child(6) { transition-delay: 0.5s }
+.scene--hero .section-content > :nth-child(7) { transition-delay: 0.6s }
+.scene--hero .section-content > :nth-child(8) { transition-delay: 0.7s }
+.scene--hero .section-content > :nth-child(9) { transition-delay: 0.8s }
+.scene--hero .section-content > :nth-child(10) { transition-delay: 0.9s }
+.scene--hero .section-content > :nth-child(11) { transition-delay: 1.0s }
 
-.scene--hero > .scroll-indicator { opacity: 0; transition: opacity .8s ease 3.2s; margin-bottom: 0; align-self: center; color: var(--gold-dk); gap: 0; }
-.scene--hero.loaded > .scroll-indicator { opacity: 1; }
-.scroll-indicator .chev { width: 24px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; animation: chevBob 2.4s ease-in-out infinite; }
-.scroll-indicator .chev + .chev { margin-top: -7px; opacity: .5; animation-delay: .2s; }
+/* Scroll-down button */
+.scene--hero > .scroll-indicator { grid-column: 1 / -1; grid-row: 3; z-index: 5; justify-self: center; align-self: start; margin: 0; padding: 8px 18px 6px; display: flex; flex-direction: column; align-items: center; gap: 0; color: var(--gold-dk); text-decoration: none; opacity: 0; transform: translateY(6px); transition: opacity .6s ease 1s, transform .6s ease 1s; -webkit-tap-highlight-color: transparent; }
+.scene--hero.loaded > .scroll-indicator { opacity: 1; transform: none; }
+.scroll-indicator__word { font-family: var(--f-title); font-weight: 600; font-size: 10px; letter-spacing: .34em; text-indent: .34em; text-transform: uppercase; opacity: 1; margin-bottom: 2px; }
+.scroll-indicator .chev { width: 28px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; animation: chevBob 1.8s ease-in-out infinite; }
+.scroll-indicator .chev + .chev { margin-top: -9px; opacity: .5; animation-delay: .18s; }
 @keyframes chevBob { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(5px) } }
 
 /* short phones: parents' names are listed again in the next section */
@@ -323,4 +326,13 @@ body {
   .scene--hero .reveal { filter: none; transform: none; }
   .tap-hand, .tap-ripple, .btn-tap__label, .scroll-indicator .chev { animation: none !important; }
   .audio-disc.is-playing .eq i { animation-duration: 2.4s !important; }
+}
+
+/* ---------- Mobile performance ---------- */
+@media (max-width: 700px) {
+  .scene--hero .reveal { filter: none; }                 /* blur is costly on phones */
+  .scene--flow .reveal { transition-duration: .7s; }
+  .temple-glow, .lantern::before { animation: none; }
+  .scene--dark::before, .scene--ivory::before, .scene--finale::before { -webkit-mask-image: none; mask-image: none; opacity: .06; }
+  html { scroll-behavior: auto; }
 }

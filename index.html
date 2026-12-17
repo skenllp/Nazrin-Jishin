@@ -31,6 +31,8 @@
   <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
 
   <link rel="preload" as="image" href="assets/images/cover.webp" type="image/webp" fetchpriority="high">
+  <link rel="preload" as="font" href="assets/fonts/great-vibes.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="assets/fonts/cormorant-garamond.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="video" href="assets/video/opening.mp4" type="video/mp4">
   <link rel="preload" as="image" href="assets/images/invitation-background.webp" type="image/webp">
 
@@ -188,6 +190,7 @@
       </div>
 
       <a class="scroll-indicator" href="#couple" aria-label="Scroll to The Bride and Groom">
+        <span class="scroll-indicator__word">Scroll Down</span>
         <svg class="chev" aria-hidden="true"><use href="#i-chevron"></use></svg>
         <svg class="chev" aria-hidden="true"><use href="#i-chevron"></use></svg>
       </a>
@@ -343,7 +346,7 @@
 
   </main>
 
-  <audio id="bgAudio" src="assets/audio/music.mp3" preload="auto" loop playsinline></audio>
+  <audio id="bgAudio" src="assets/audio/music.mp3" preload="none" loop playsinline></audio>
 
   <button id="audioBtn" class="audio-disc" type="button" aria-pressed="false" aria-label="Play music" hidden>
     <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>

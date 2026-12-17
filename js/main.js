@@ -218,7 +218,7 @@
   var heroEl = document.getElementById('hero');
   var heroReadyPromise = null;
   var heroIsReady = false;
-  var TEXT_REVEAL_MS = 520; /* after .loaded fade starts */
+  var TEXT_REVEAL_MS = 0; /* after .loaded fade starts */
 
   var HERO_CANDIDATES = (
     (heroImg && heroImg.getAttribute('data-candidates')) ||
@@ -526,7 +526,7 @@
       if (opening && !finished) finishReveal();
     });
     video.addEventListener('timeupdate', function () {
-      if (video.duration && video.duration - video.currentTime < 0.12) finishReveal();
+      if (video.duration && video.duration - video.currentTime < 0.3) finishReveal();
     });
     /* Re-warm hero mid-playback in case the early pass was aborted */
     video.addEventListener('playing', function () { ensureHeroReady(); }, { once: true });
