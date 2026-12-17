@@ -371,3 +371,7 @@ body {
 #couple .portrait-frame { stroke: #B8902F; }
 #couple .portrait-frame path { stroke-width: 1.5; }
 #couple .couple-amp { background: linear-gradient(180deg, #C9A24A, #8A6420); -webkit-background-clip: text; background-clip: text; }
+
+/* Thank You: keep the words once the particles have formed and lifted */
+body.finale-particles.finale-glow-on .finale-fallback { opacity: 1; }
+#lunch .lux-note { margin-bottom: 18px; }
