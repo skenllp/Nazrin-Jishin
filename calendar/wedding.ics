@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nazrin and Jishin//Nikkah Invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nikkah-nazrin-jishin-20270404@wedding
+DTSTAMP:20261217T050000Z
+DTSTART:20270404T060000Z
+DTEND:20270404T083000Z
+SUMMARY:Nikkah of Nazrin Jahan & Jishin Badar
+DESCRIPTION:Nikkah followed by Lunch.\nWith immense joy\, we invite you to celebrate the Nikkah of Nazrin Jahan and Jishin Badar.
+LOCATION:Zahra’s International Convention Centre\, NH 66\, Chenthrapinni\, Palapetty\, Thrissur\, Kerala
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Nikkah tomorrow at 11:30 AM
+END:VALARM
+END:VEVENT
+END:VCALENDAR

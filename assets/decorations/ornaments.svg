@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+<radialGradient id="lg" cx="50%" cy="55%" r="55%"><stop offset="0" stop-color="#FFF1C9"/><stop offset=".55" stop-color="#F6C873"/><stop offset="1" stop-color="#C98B2E"/></radialGradient>
+</defs>
+
+<!-- Corner filigree (top-left orientation) -->
+<symbol id="corner" viewBox="0 0 120 120">
+<g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round">
+<path d="M4 116V40C4 20 20 4 40 4H116"/>
+<path d="M12 116V44C12 26 26 12 44 12H116" opacity=".6"/>
+<path d="M4 40C18 40 28 30 28 16" opacity=".8"/>
+<path d="M40 4C40 18 30 28 16 28" opacity=".8"/>
+<path d="M23.64 23.64H36.36V36.36H23.64ZM30 21L39 30L30 39L21 30Z"/>
+<path d="M58 12c6 8 14 10 22 6M12 58c8 6 10 14 6 22" opacity=".7"/>
+<path d="M86 12c3 4 8 5 12 3M12 86c4 3 5 8 3 12" opacity=".5"/>
+</g>
+<g fill="currentColor"><circle cx="30" cy="30" r="2.1"/><circle cx="116" cy="4" r="1.6"/><circle cx="4" cy="116" r="1.6"/><circle cx="80" cy="18" r="1.4"/><circle cx="18" cy="80" r="1.4"/></g>
+</symbol>
+
+<!-- Eight-point star (Rub el Hizb) -->
+<symbol id="star8" viewBox="0 0 40 40">
+<path fill="none" stroke="currentColor" stroke-width="1.2" d="M7.98 7.98H32.02V32.02H7.98ZM20 3L37 20L20 37L3 20Z"/>
+<circle cx="20" cy="20" r="5.5" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="20" cy="20" r="1.8" fill="currentColor"/>
+</symbol>
+
+<!-- Crescent with star -->
+<symbol id="crescent" viewBox="0 0 48 48">
+<path fill="currentColor" d="M27.5 6.2A18 18 0 1 0 41.8 32.6 14.6 14.6 0 1 1 27.5 6.2Z"/>
+<path fill="currentColor" d="M39 9.5l1.3 3.6 3.8.1-3 2.3 1.1 3.7-3.2-2.2-3.2 2.2 1.1-3.7-3-2.3 3.8-.1z"/>
+</symbol>
+
+<!-- Hanging Arabic lantern -->
+<symbol id="lantern" viewBox="0 0 64 170">
+<g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round">
+<path d="M32 0V30"/>
+<circle cx="32" cy="34" r="4"/>
+<path d="M20 52c0-8 5.5-14 12-14s12 6 12 14z"/>
+<path d="M17 52h30l-2 6H19z"/>
+<path d="M19 58c-2 10-3 22-1 40 1 8 6 14 14 16 8-2 13-8 14-16 2-18 1-30-1-40z" fill="url(#lg)" fill-opacity=".9"/>
+<path d="M25.5 58c-1.4 12-1.6 26 0 52M38.5 58c1.4 12 1.6 26 0 52M32 58v56" opacity=".75"/>
+<path d="M19.5 74h25M19 92h26" opacity=".6"/>
+<path d="M22 118h20l-3 7H25z"/>
+<path d="M27 125c0 5 2 8 5 10 3-2 5-5 5-10"/>
+<path d="M32 135v10"/>
+<circle cx="32" cy="148" r="2.6"/>
+</g>
+<path fill="#FFF8E2" d="M32 80c-3.2 4-3.6 8 0 11.5 3.6-3.5 3.2-7.5 0-11.5z"/>
+</symbol>
+
+<!-- Mosque silhouette -->
+<symbol id="mosque" viewBox="0 0 480 150">
+<g fill="currentColor">
+<path d="M196 150V96c0-30 20-50 44-62 24 12 44 32 44 62v54z"/>
+<path d="M238 34c0-6 2-10 2-14 0 4 2 8 2 14z"/><rect x="239" y="8" width="2" height="14"/><path d="M240 2a5 5 0 1 0 4 7 4 4 0 1 1-4-7z"/>
+<path d="M140 150v-38c0-14 10-24 22-30 12 6 22 16 22 30v38z"/>
+<path d="M296 150v-38c0-14 10-24 22-30 12 6 22 16 22 30v38z"/>
+<rect x="160" y="70" width="4" height="12"/><rect x="316" y="70" width="4" height="12"/>
+<path d="M104 150V40l6-8 6 8v110z"/><path d="M100 46h20v5h-20zM101 84h18v4h-18z"/><path d="M108 32l2-14 2 14z"/>
+<path d="M364 150V40l6-8 6 8v110z"/><path d="M360 46h20v5h-20zM361 84h18v4h-18z"/><path d="M368 32l2-14 2 14z"/>
+<rect x="60" y="128" width="360" height="22"/>
+<path d="M40 150v-20c0-6 6-10 12-12 6 2 12 6 12 12v20zM416 150v-20c0-6 6-10 12-12 6 2 12 6 12 12v20z"/>
+<rect x="0" y="144" width="480" height="6"/>
+</g>
+</symbol>
+</svg>
