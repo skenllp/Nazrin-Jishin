@@ -830,7 +830,6 @@ body:not(.is-revealed) #site * {
 
 /* Below-the-fold scenes skip layout/paint until near the viewport */
 #story,
-#timeline,
 #couple,
 #family,
 #ceremony,
